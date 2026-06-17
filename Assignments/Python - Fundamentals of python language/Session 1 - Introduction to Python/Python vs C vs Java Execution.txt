@@ -1,0 +1,56 @@
+Python vs C vs Java Execution
+Python
+
+Python is an interpreted language. The Python interpreter reads and executes code line by line at runtime.
+
+Example:
+
+print("Hello")
+
+When you run the file, Python directly executes the statement through the interpreter.
+
+C
+
+C is a compiled language. The source code is first converted into machine code by a compiler, and then the executable file is run.
+
+Example:
+
+#include <stdio.h>
+
+int main() {
+    printf("Hello");
+    return 0;
+}
+
+Steps:
+
+Compile using GCC.
+Run the generated executable.
+Java
+
+Java uses both compilation and interpretation. Java code is compiled into bytecode, and the Java Virtual Machine (JVM) executes that bytecode.
+
+Example:
+
+public class Hello {
+    public static void main(String[] args) {
+        System.out.println("Hello");
+    }
+}
+
+Steps:
+
+Compile:
+
+javac Hello.java
+
+Run:
+
+java Hello
+Summary
+Language	Execution Method
+Python	Interpreted by the Python interpreter
+C	Compiled directly to machine code
+Java	Compiled to bytecode, then executed by the JVM
+
+Python is generally easier and faster to develop with, while C often provides the highest performance. Java offers a balance between portability and performance.
